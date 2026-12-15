@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Link Hub</title>
+  <style>
+    :root{color-scheme:light dark;--bg:#0f172a;--card:#1e293b;--ink:#f8fafc;--acc:#3b82f6}
+    body{margin:0;min-height:100vh;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);display:grid;place-items:center;padding:20px}
+    .wrap{width:100%;max-width:380px;text-align:center}
+    .avatar{width:84px;height:84px;border-radius:24px;background:var(--acc);display:grid;place-items:center;margin:0 auto 14px;font-size:32px;font-weight:800}
+    h1{margin:0 0 6px;font-size:22px} p{margin:0 0 22px;opacity:.75;font-size:14px}
+    .link{display:block;padding:15px;margin:10px 0;border-radius:14px;background:var(--card);color:inherit;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,.08)}
+    button.link{width:100%;font:inherit;font-weight:600;cursor:pointer;background:var(--acc);border:0}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="avatar">A</div>
+    <h1>Creator Name</h1>
+    <p>Designer, Developer & Digital Maker</p>
+    <a class="link" href="https://example.com">Portfolio Website</a>
+    <a class="link" href="https://youtube.com">YouTube Channel</a>
+    <a class="link" href="mailto:hello@example.com">Contact Me</a>
+    <button class="link" onclick="window.GHBridge && GHBridge.share('Check my links', 'Visit my app', location.href)">Share App</button>
+  </main>
+</body>
+</html>
